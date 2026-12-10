@@ -1,4 +1,4 @@
-// 既存104品＋オレンジページ公開レシピを参考に1人分へ調整した18品。著作者名・元記事URLを登録。
+// 登録119品。料理家のレシピは参考元・調整内容を併記。
 window.KONDATE_CATALOG = [
   {
     "id": "recipe_001",
@@ -881,17 +881,6 @@ window.KONDATE_CATALOG = [
     "url": null
   },
   {
-    "id": "recipe_081",
-    "category": "curry",
-    "cuisine": "和風",
-    "style": "豚こま・だし",
-    "name": "豚こまと玉ねぎの和風だしカレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
     "id": "recipe_082",
     "category": "curry",
     "cuisine": "洋風",
@@ -914,44 +903,11 @@ window.KONDATE_CATALOG = [
     "url": null
   },
   {
-    "id": "recipe_084",
-    "category": "curry",
-    "cuisine": "和風",
-    "style": "鶏・ごぼう",
-    "name": "鶏ももとごぼうの和風カレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
     "id": "recipe_085",
     "category": "curry",
     "cuisine": "洋風",
     "style": "ほうれん草・鶏",
     "name": "鶏肉とほうれん草のクリーミーカレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_086",
-    "category": "curry",
-    "cuisine": "和風",
-    "style": "豚・れんこん",
-    "name": "豚肉とれんこんのシャキシャキカレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_087",
-    "category": "curry",
-    "cuisine": "和風",
-    "style": "そぼろ・厚揚げ",
-    "name": "厚揚げと鶏そぼろの和風カレー",
     "source": "家庭料理の登録例",
     "original": null,
     "adjustment": null,
@@ -974,17 +930,6 @@ window.KONDATE_CATALOG = [
     "cuisine": "洋風",
     "style": "牛・玉ねぎ",
     "name": "牛肉と飴色玉ねぎの濃厚カレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_090",
-    "category": "curry",
-    "cuisine": "和風",
-    "style": "みそ・鶏",
-    "name": "鶏肉と白菜の味噌カレー",
     "source": "家庭料理の登録例",
     "original": null,
     "adjustment": null,
@@ -1341,5 +1286,27 @@ window.KONDATE_CATALOG = [
     "original": "中華風コーンスープ",
     "adjustment": "公開材料を参考に1人分の重量・調味料を目安換算し、工程をアプリ用に要約。元記事と同一のレシピではありません。正確な材料と手順は参考元リンクをご確認ください。",
     "url": "https://www.orangepage.net/recipes/121167"
+  },
+  {
+    "id": "recipe_123",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "タイ料理・バジル炒め",
+    "name": "本格ガパオライス",
+    "source": "長澤恵／オレンジページ",
+    "original": "基本のガパオ",
+    "adjustment": "2人分の公開材料を1人分の目安に換算。辛さは調整可能。油は使用量の目安。ご飯は献立側で別途計上。酸味のある追加だれは使用しない。",
+    "url": "https://www.orangepage.net/news-daily/117691"
+  },
+  {
+    "id": "recipe_124",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "台湾料理・甘辛煮込み",
+    "name": "ルーローハン（魯肉飯）",
+    "source": "家庭料理の登録例",
+    "original": null,
+    "adjustment": null,
+    "url": null
   }
 ];
