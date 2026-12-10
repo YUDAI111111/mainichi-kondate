@@ -71,3 +71,8 @@ GitHub Pagesは公開Webサイトです。初期の好き嫌い設定は個人�
 - 文部科学省 日本食品標準成分表2020年版（八訂）：https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html
 - CSV変換元（CC BY 4.0）：https://github.com/katoharu432/standards-tables-of-food-composition-in-japan
 - 現在の成分マッピングファイル：`micro-food-data.js`。商品・加熱後の実測値ではなく、食品成分表の標準値から計算します。
+
+## 旬の食材の優先
+- 献立対象日（月をまたぐ週は各日）の月を自動判定。`seasonal-foods.js` の旬の目安に基づいて、主菜・副菜・汁物・鍋の選択を加重し、単品差し替えにも反映します。定番カレー・パスタの既存ルールは維持します。
+- 旬の料理は献立カードとレシピ一覧に食材名を表示。旬以外の料理も選択可能。好き嫌い、除外、相性、既存の献立ルールが優先されます。
+- 旬の時期は国内一般の目安で、長野県産の出荷・実売価格のリアルタイムデータではありません。参照先は `seasonal-foods.js` に記載。
