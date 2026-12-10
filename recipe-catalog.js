@@ -1,4 +1,4 @@
-// 登録119品。料理家のレシピは参考元・調整内容を併記。
+// 登録114品。料理家のレシピは参考元・調整内容を併記。
 window.KONDATE_CATALOG = [
   {
     "id": "recipe_001",
@@ -895,63 +895,8 @@ window.KONDATE_CATALOG = [
     "id": "recipe_083",
     "category": "curry",
     "cuisine": "洋風",
-    "style": "ビーフ・きのこ",
-    "name": "牛肉ときのこの欧風カレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_085",
-    "category": "curry",
-    "cuisine": "洋風",
-    "style": "ほうれん草・鶏",
-    "name": "鶏肉とほうれん草のクリーミーカレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_088",
-    "category": "curry",
-    "cuisine": "洋風",
-    "style": "さつまいも・鶏",
-    "name": "鶏肉とさつまいものまろやかカレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_089",
-    "category": "curry",
-    "cuisine": "洋風",
-    "style": "牛・玉ねぎ",
-    "name": "牛肉と飴色玉ねぎの濃厚カレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_091",
-    "category": "curry",
-    "cuisine": "中華",
-    "style": "麻婆カレー",
-    "name": "ひき肉と豆腐の麻婆風カレー",
-    "source": "家庭料理の登録例",
-    "original": null,
-    "adjustment": null,
-    "url": null
-  },
-  {
-    "id": "recipe_092",
-    "category": "curry",
-    "cuisine": "洋風",
-    "style": "チーズ・ポーク",
-    "name": "豚肉とじゃがいものチーズカレー",
+    "style": "定番ビーフカレー",
+    "name": "ビーフカレー",
     "source": "家庭料理の登録例",
     "original": null,
     "adjustment": null,
