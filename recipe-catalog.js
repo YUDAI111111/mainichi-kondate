@@ -1,4 +1,4 @@
-// 登録114品。料理家のレシピは参考元・調整内容を併記。
+// 登録124品。料理家のレシピは参考元・調整内容を併記。
 window.KONDATE_CATALOG = [
   {
     "id": "recipe_001",
@@ -1253,5 +1253,115 @@ window.KONDATE_CATALOG = [
     "original": null,
     "adjustment": null,
     "url": null
+  },
+  {
+    "id": "recipe_125",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "炒め煮",
+    "name": "白菜と豚ひき肉の炒め煮",
+    "source": "瀬尾 幸子／オレンジページ",
+    "original": "白菜と豚ひき肉の炒め煮",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。白菜の枚数を重量に換算。辛さは調整可能。",
+    "url": "https://www.orangepage.net/recipes/115209"
+  },
+  {
+    "id": "recipe_126",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "甘辛煮",
+    "name": "大根と豚肉の甘辛煮",
+    "source": "瀬尾 幸子／オレンジページ",
+    "original": "大根と豚肉の甘辛煮",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。大根の重量を目安換算。しし唐は任意の添え物として省略。",
+    "url": "https://www.orangepage.net/recipes/115046"
+  },
+  {
+    "id": "recipe_127",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "オイスター炒め",
+    "name": "白菜と牛肉のオイスターソース炒め",
+    "source": "牧野 直子／オレンジページ",
+    "original": "白菜と牛肉のオイスターソース炒め",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。白菜を重量換算。牛もも焼肉用を使用。",
+    "url": "https://www.orangepage.net/recipes/300524"
+  },
+  {
+    "id": "recipe_128",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "照り焼き",
+    "name": "ぶりの照り焼き",
+    "source": "野本 やすゆき／オレンジページ",
+    "original": "ぶりの照り焼き",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。原典の2人分から換算。大根おろしの重量は目安。",
+    "url": "https://www.orangepage.net/food/series-food/nomoto/186431"
+  },
+  {
+    "id": "recipe_129",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "オイスター炒め",
+    "name": "れんこんと豚肉のオイスターソース炒め",
+    "source": "加藤 美由紀／オレンジページ",
+    "original": "れんこんと豚肉のオイスターソース炒め",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。酢水での下処理を真水に変更。れんこんの重量は目安。",
+    "url": "https://www.orangepage.net/recipes/115202"
+  },
+  {
+    "id": "recipe_130",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "きんぴら",
+    "name": "れんこんのきんぴら",
+    "source": "長谷川 佳子／オレンジページ",
+    "original": "れんこんのきんぴら",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。酢を使わず下ゆで。ごまは白ごまに統一。",
+    "url": "https://www.orangepage.net/recipes/114887"
+  },
+  {
+    "id": "recipe_131",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "煮びたし",
+    "name": "白菜とわかめの煮びたし",
+    "source": "藤野 嘉子／オレンジページ",
+    "original": "白菜とわかめの煮びたし",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。生わかめを乾燥わかめに換算。白菜と油揚げの重量は目安。",
+    "url": "https://www.orangepage.net/recipes/100271"
+  },
+  {
+    "id": "recipe_132",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "じゃこ炒め",
+    "name": "小松菜のじゃこ炒め（酢なし）",
+    "source": "藤野 嘉子／オレンジページ",
+    "original": "小松菜のじゃこ炒め",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。酸味を避けるため酢を省略。",
+    "url": "https://www.orangepage.net/recipes/305124"
+  },
+  {
+    "id": "recipe_133",
+    "category": "soup",
+    "cuisine": "中華",
+    "style": "かきたま",
+    "name": "長ねぎと卵の中華風かきたまスープ",
+    "source": "大久保 恵子／オレンジページ",
+    "original": "中華風かきたまスープ",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。長ねぎ・のりの重量を目安換算。",
+    "url": "https://www.orangepage.net/recipes/120346"
+  },
+  {
+    "id": "recipe_134",
+    "category": "soup",
+    "cuisine": "中華",
+    "style": "ねぎスープ",
+    "name": "ねぎとのりのスープ",
+    "source": "武蔵 裕子／オレンジページ",
+    "original": "ねぎとのりのスープ",
+    "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。ねぎ・のり・調味料の重量を目安換算。",
+    "url": "https://www.orangepage.net/recipes/301815"
   }
 ];

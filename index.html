@@ -293,10 +293,10 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible,te
 </div><button class="btn primary settings-save" id="savesettings">設定を保存して献立へ反映</button></div><div class="panel"><h2>好き嫌い・制限食材</h2><p class="small muted">削除・追加・編集が可能。アレルギーは好みと区別して管理します。</p><div style="display:flex;gap:7px;flex-wrap:wrap"><input id="pref-input" placeholder="食材・料理・条件" style="flex:1"><select id="pref-type"><option value="dislike">苦手</option><option value="allergy">アレルギー</option><option value="like">好き</option><option value="condition">条件付き</option></select><button class="btn primary" id="addpref">追加</button></div><div style="margin-top:16px" id="prefs"></div><h3 style="margin-top:20px">まずそう・候補から除外した料理</h3><p class="small muted">週間献立や評価のリセットでも保持します。個別に候補へ戻せます。</p><div id="rejected-recipes"></div><p class="subtle">アレルギーのある食材は、少量なら食べられる場合でもAIが安全と判断して提案しない設計です。</p></div></div><section class="section"><div class="panel"><h2>食材の単価（仮単価・編集可能）</h2><p class="small muted">献立を変更するたびに、1日の食費と週間の買い物予定額を自動更新します。実際の購入金額に合わせて編集してください。</p><details><summary style="cursor:pointer;font-weight:800;margin:10px 0">現在のレシピで使用する食材の単価を編集</summary><div id="price-master"></div><button class="btn primary" id="save-price-master" style="margin:12px 0">食材単価を保存</button></details></div></section><section class="section"><div class="panel"><h2>データの管理</h2><p class="small muted">このアプリではブラウザのローカルストレージに保存します。別端末への同期はありません。</p><div class="toolbar"><button class="btn" id="importbtn">保存データを読み込み</button><input id="importfile" type="file" accept="application/json" hidden><button class="btn danger" id="resetall">初期データに戻す</button></div></div></section></div>
 <div class="footer">まいにち献立 ｜ 設定・献立はこの端末のブラウザに保存されます。栄養素と食費は参考値です。</div></main></div>
 <div class="modalbg" id="modalbg"><div class="modal"><h3 id="modaltitle"></h3><div id="modalcontent"></div><div class="modal-actions"><button id="modalclose" class="btn">閉じる</button></div></div></div>
-<script src="recipe-catalog.js?v=20261210-3"></script>
-<script src="recipe-details.js?v=20261210-3"></script>
+<script src="recipe-catalog.js?v=20261210-winter10"></script>
+<script src="recipe-details.js?v=20261210-winter10"></script>
 <script src="meal-pairing.js"></script>
-<script src="rice-dinner-rules.js"></script><script src="seasonal-foods.js?v=1"></script>
+<script src="rice-dinner-rules.js"></script><script src="seasonal-foods.js?v=2"></script>
 <script>
 // 各分量は試作用の1人分。味付けの厳密なレシピや公的栄養値を保証するものではありません。
 const R={
