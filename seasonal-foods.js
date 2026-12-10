@@ -16,7 +16,10 @@ window.KONDATE_SEASON=(()=>{
  'チンゲンサイ':[4,5,10,11],'スイートバジル':[6,7,8,9],'三つ葉':[3,4,5],
  '生姜':[9,10,11],'にんにく':[5,6,7],'たけのこ':[3,4,5],
  'たら':[12,1,2],'さば':[10,11,12,1,2],'あじ':[5,6,7,8],'鮭':[9,10,11],
- 'ぶり':[12,1,2],'れんこん':[11,12,1,2,3]
+ 'ぶり':[12,1,2],'れんこん':[11,12,1,2,3],
+ 'アスパラガス':[4,5,6],'新玉ねぎ':[3,4,5],'スナップえんどう':[4,5,6],
+ 'なす':[6,7,8,9],'オクラ':[6,7,8,9],'青じそ':[6,7,8],'赤ピーマン':[6,7,8,9],
+ 'さんま':[9,10,11],'里いも':[9,10,11,12],'まいたけ':[9,10,11],'しめじ':[9,10,11],'生しいたけ':[3,4,9,10,11]
  };
  function monthAt(weekStart,day=0){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(String(weekStart||'')))return new Date().getMonth()+1;
@@ -27,10 +30,10 @@ window.KONDATE_SEASON=(()=>{
   // 食材名の完全一致。薬味、缶詰・水煮・冷凍品は旬の加点対象にしない。
   return [...new Set((recipe?.ings||[]).filter(x=>Number(x[1])>=20&&x[2]==='g'&&months[x[0]]?.includes(month)).map(x=>x[0]))];
  }
- function score(recipe,month){return Math.min(3,matches(recipe,month).length);}
+ function score(recipe,month){return Math.min(3,matches(recipe,month).length)+(recipe?.seasonMonths?.includes(month)?2:0);}
  function pick(items,registry,month,random=Math.random){
   if(!items.length)return undefined;
-  const weight=items.map(k=>1+3*score(registry[k],month));
+  const weight=items.map(k=>{const recipe=registry[k];return recipe?.seasonMonths?.length&&!recipe.seasonMonths.includes(month)?0.5:1+3*score(recipe,month);});
   let ticket=random()*weight.reduce((a,b)=>a+b,0);
   for(let i=0;i<items.length;i++){ticket-=weight[i];if(ticket<0)return items[i];}
   return items[items.length-1];

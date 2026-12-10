@@ -1,4 +1,4 @@
-// 登録124品。料理家のレシピは参考元・調整内容を併記。
+// 登録143品。料理家のレシピは参考元・調整内容を併記。
 window.KONDATE_CATALOG = [
   {
     "id": "recipe_001",
@@ -1363,5 +1363,309 @@ window.KONDATE_CATALOG = [
     "original": "ねぎとのりのスープ",
     "adjustment": "1人分の計算用数量に換算し、手順をアプリ用に再構成。ねぎ・のり・調味料の重量を目安換算。",
     "url": "https://www.orangepage.net/recipes/301815"
+  },
+  {
+    "id": "recipe_135",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "肉巻き",
+    "name": "アスパラの肉巻き照り焼き",
+    "source": "脇 雅世／オレンジページ",
+    "original": "アスパラの肉巻き照り焼き",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/139011",
+    "seasonMonths": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "recipe_136",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "ピリ辛炒め",
+    "name": "鶏肉と新玉ねぎのピリ辛炒め",
+    "source": "オレンジページ",
+    "original": "鶏肉と新玉ねぎのピリ辛炒め",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/126606",
+    "seasonMonths": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "recipe_137",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "香味炒め",
+    "name": "たけのこと豚肉の中華炒め",
+    "source": "オレンジページ",
+    "original": "たけのこと豚肉の中華炒め",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/303791",
+    "seasonMonths": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "recipe_138",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "ごまあえ",
+    "name": "菜の花のごまあえ",
+    "source": "オレンジページ",
+    "original": "菜の花のごまあえ",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/118093",
+    "seasonMonths": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "recipe_139",
+    "category": "soup",
+    "cuisine": "和風",
+    "style": "春の味噌汁",
+    "name": "スナップえんどうと新玉ねぎのみそ汁",
+    "source": "オレンジページ",
+    "original": "スナップえんどうと新玉ねぎのみそ汁",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/305304",
+    "seasonMonths": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "id": "recipe_140",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "味噌炒め",
+    "name": "なす、ピーマン、豚肉のみそ炒め",
+    "source": "オレンジページ",
+    "original": "なす、ピーマン、豚肉のみそ炒め",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/304563",
+    "seasonMonths": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "recipe_141",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "肉詰め",
+    "name": "ピーマンの肉詰め照り焼き",
+    "source": "オレンジページ",
+    "original": "ピーマンの肉詰め照り焼き",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/301838",
+    "seasonMonths": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "recipe_142",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "おかかあえ",
+    "name": "レンチンオクラのおかかのせ",
+    "source": "オレンジページ",
+    "original": "レンチンオクラのおかかのせ",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/303249",
+    "seasonMonths": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "recipe_143",
+    "category": "soup",
+    "cuisine": "中華",
+    "style": "卵スープ",
+    "name": "オクラと卵のスープ",
+    "source": "オレンジページ",
+    "original": "オクラと卵のスープ",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/118596",
+    "seasonMonths": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "recipe_144",
+    "category": "soup",
+    "cuisine": "和風",
+    "style": "味噌汁",
+    "name": "なすと青じそのみそ汁",
+    "source": "瀬尾 幸子／オレンジページ",
+    "original": "なすと青じそのみそ汁",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/115051",
+    "seasonMonths": [
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "recipe_145",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "塩焼き",
+    "name": "さんまの塩焼き",
+    "source": "オレンジページ",
+    "original": "さんまの塩焼き",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/115007",
+    "seasonMonths": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "recipe_146",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "味噌蒸し焼き",
+    "name": "鮭のちゃんちゃん焼き",
+    "source": "濱田 美里／オレンジページ",
+    "original": "鮭のちゃんちゃん焼き",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/136361",
+    "seasonMonths": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "recipe_147",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "おかずきんぴら",
+    "name": "さつまいもと豚肉のおかずきんぴら",
+    "source": "オレンジページ",
+    "original": "さつまいもと豚肉のおかずきんぴら",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/303223",
+    "seasonMonths": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "recipe_148",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "甘辛煮",
+    "name": "里いもの煮っころがし",
+    "source": "オレンジページ",
+    "original": "里いもの煮っころがし",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/news-daily/316625",
+    "seasonMonths": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "recipe_149",
+    "category": "soup",
+    "cuisine": "和風",
+    "style": "きのこ汁",
+    "name": "きのこ汁",
+    "source": "オレンジページ",
+    "original": "きのこ汁",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/117591",
+    "seasonMonths": [
+      9,
+      10,
+      11
+    ]
+  },
+  {
+    "id": "recipe_150",
+    "category": "main",
+    "cuisine": "和風",
+    "style": "煮魚",
+    "name": "ぶり大根",
+    "source": "城戸崎 愛／オレンジページ",
+    "original": "ぶり大根",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/126299",
+    "seasonMonths": [
+      12,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "recipe_151",
+    "category": "main",
+    "cuisine": "中華",
+    "style": "ナムル",
+    "name": "春菊と豚肉のおかずナムル",
+    "source": "オレンジページ",
+    "original": "春菊と豚肉のおかずナムル",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/136246",
+    "seasonMonths": [
+      12,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "recipe_152",
+    "category": "side",
+    "cuisine": "和風",
+    "style": "ごまあえ",
+    "name": "春菊のごまあえ",
+    "source": "城戸崎 愛／オレンジページ",
+    "original": "春菊のごまあえ",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。",
+    "url": "https://www.orangepage.net/recipes/118622",
+    "seasonMonths": [
+      12,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "recipe_153",
+    "category": "pot",
+    "cuisine": "和風",
+    "style": "雪見鍋",
+    "name": "たらと豆腐の雪見鍋",
+    "source": "オレンジページ",
+    "original": "たらと豆腐の雪見鍋",
+    "adjustment": "公開レシピを参考に、アプリ用の1人分目安量と独自の要約手順に調整。正確な原典の分量・手順はリンク先を参照。柑橘・酸味のあるたれを省略。",
+    "url": "https://www.orangepage.net/recipes/119252",
+    "seasonMonths": [
+      12,
+      1,
+      2
+    ]
   }
 ];
