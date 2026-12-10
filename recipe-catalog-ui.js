@@ -6,6 +6,7 @@ function renderCatalog(){
   const src=el("catalog-source").value;
   const query=el("catalog-query").value.trim().toLocaleLowerCase("ja");
   const matches=KONDATE_CATALOG.filter(item=>{
+    if(isRejectedRecipe(item.appId))return false;
     if(item.category==='main'&&!window.KONDATE_RICE_RULES.riceFriendly(item.appId,R,KONDATE_CATALOG))return false;
     if(cat&&item.category!==cat)return false;
     if(cuisine&&item.cuisine!==cuisine)return false;
@@ -23,9 +24,10 @@ function renderCatalog(){
     return '<article class="catalog-card category-'+esc(item.category)+'"><div class="catalog-card-head"><span class="catalog-kind">'+esc(CATALOG_CATEGORY_LABEL[item.category])+'</span><span class="catalog-meta">'+esc(item.cuisine)+'・'+esc(item.style)+'</span></div>'+
       '<h3>'+esc(item.name)+'</h3>'+
       (item.original?'<details class="catalog-disclosure"><summary>参考元と調整内容</summary><div class="catalog-note">'+ref+'</div></details>':'<p class="catalog-note-simple">家庭料理の登録例</p>')+
-      '<div class="catalog-actions"><a class="btn tiny" style="text-decoration:none" href="recipe.html?id='+encodeURIComponent(item.id)+'&people='+Number(s.people)+'" target="_blank" rel="noopener noreferrer" aria-label="材料と作り方を別タブで開く">レシピを見る</a><button class="btn tiny primary" data-catalog-use="'+esc(item.id)+'">献立に使う</button></div></article>';
+      '<div class="catalog-actions"><a class="btn tiny" style="text-decoration:none" href="recipe.html?id='+encodeURIComponent(item.id)+'&people='+Number(s.people)+'" target="_blank" rel="noopener noreferrer" aria-label="材料と作り方を別タブで開く">レシピを見る</a><button class="btn tiny primary" data-catalog-use="'+esc(item.id)+'">献立に使う</button><button class="btn tiny" data-catalog-reject="'+esc(item.id)+'">まずそう</button></div></article>';
   }).join("")||"<p>条件に一致する料理はありません。</p>";
   document.querySelectorAll("[data-catalog-detail]").forEach(btn=>btn.onclick=()=>catalogDetail(btn.dataset.catalogDetail));
+  document.querySelectorAll("[data-catalog-reject]").forEach(btn=>btn.onclick=()=>{const item=KONDATE_CATALOG.find(x=>x.id===btn.dataset.catalogReject);if(item&&rejectRecipe(item.appId)){for(let i=0;i<s.week.length;i++)for(const t of mealRoles(s.week[i]))if(s.week[i][t]===item.appId)rejectAndReplace(i,t);save();renderCatalog();renderPlanner();}});
   document.querySelectorAll("[data-catalog-use]").forEach(btn=>btn.onclick=()=>catalogUse(btn.dataset.catalogUse));
 }
 function catalogDetail(recipeId){
